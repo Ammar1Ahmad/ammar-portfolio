@@ -69,19 +69,13 @@ export default {
 			},
 			backgroundImage: {
 				'gradient-primary': 'var(--gradient-primary)',
-				'gradient-secondary': 'var(--gradient-secondary)',
 				'gradient-glow': 'var(--gradient-glow)',
-				'gradient-mesh': 'var(--gradient-mesh)',
-				'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
-				'gradient-conic': 'conic-gradient(from 180deg at 50% 50%, var(--tw-gradient-stops))'
+				'gradient-mesh': 'var(--gradient-mesh)'
 			},
 			boxShadow: {
 				'glow': 'var(--shadow-glow)',
 				'glass': 'var(--shadow-glass)',
-				'card': 'var(--shadow-card)',
-				'elegant': 'var(--shadow-elegant)',
-				'premium': '0 25px 50px -12px hsl(213 94% 68% / 0.25)',
-				'soft': '0 2px 10px hsl(220 27% 4% / 0.1)'
+				'card': 'var(--shadow-card)'
 			},
 			borderRadius: {
 				lg: 'var(--radius)',
@@ -144,24 +138,6 @@ export default {
 					'50%': {
 						boxShadow: '0 0 40px hsl(var(--primary) / 0.6)'
 					}
-				},
-				'shimmer': {
-					'0%': {
-						backgroundPosition: '-200% 0'
-					},
-					'100%': {
-						backgroundPosition: '200% 0'
-					}
-				},
-				'fade-in-up': {
-					'0%': {
-						opacity: '0',
-						transform: 'translateY(30px)'
-					},
-					'100%': {
-						opacity: '1',
-						transform: 'translateY(0)'
-					}
 				}
 			},
 			animation: {
@@ -170,9 +146,7 @@ export default {
 				'gradient-shift': 'gradient-shift 3s ease-in-out infinite',
 				'floating': 'floating 6s ease-in-out infinite',
 				'pulse-glow': 'pulse-glow 2s ease-in-out infinite',
-				'particle-float': 'particle-float 20s linear infinite',
-				'shimmer': 'shimmer 2s linear infinite',
-				'fade-in-up': 'fade-in-up 0.6s ease-out'
+				'particle-float': 'particle-float 20s linear infinite'
 			}
 		}
 	},

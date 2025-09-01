@@ -8,64 +8,61 @@
 
 @layer base {
   :root {
-    /* Core theme colors - Professional slate & navy palette */
-    --background: 220 27% 4%;
-    --foreground: 215 25% 96%;
+    /* Core theme colors - Futuristic blue/purple palette */
+    --background: 220 25% 6%;
+    --foreground: 220 15% 95%;
     
     /* Glass morphism backgrounds */
-    --glass-bg: 220 23% 6%;
-    --glass-border: 215 20% 25%;
+    --glass-bg: 220 25% 8%;
+    --glass-border: 220 30% 20%;
     
-    /* Primary brand colors - Elegant navy */
-    --primary: 213 94% 68%;
-    --primary-glow: 213 100% 75%;
-    --primary-dark: 213 84% 55%;
-    --primary-foreground: 220 27% 4%;
+    /* Primary brand colors */
+    --primary: 250 80% 60%;
+    --primary-glow: 250 100% 75%;
+    --primary-dark: 250 60% 45%;
+    --primary-foreground: 220 15% 95%;
     
-    /* Secondary accents - Sophisticated gold */
-    --secondary: 45 93% 58%;
-    --secondary-glow: 45 100% 70%;
-    --secondary-foreground: 220 27% 4%;
+    /* Secondary accents */
+    --secondary: 280 70% 65%;
+    --secondary-glow: 280 90% 80%;
+    --secondary-foreground: 220 15% 95%;
     
-    /* Interactive elements - Premium teal */
-    --accent: 189 85% 62%;
-    --accent-glow: 189 95% 75%;
-    --accent-foreground: 220 27% 4%;
+    /* Interactive elements */
+    --accent: 200 100% 70%;
+    --accent-glow: 200 100% 85%;
+    --accent-foreground: 220 25% 6%;
     
     /* Card backgrounds */
-    --card: 220 23% 7%;
-    --card-foreground: 215 25% 94%;
+    --card: 220 25% 8%;
+    --card-foreground: 220 15% 95%;
     
     /* Status colors */
-    --success: 142 76% 36%;
-    --warning: 32 95% 44%;
-    --destructive: 0 84% 60%;
-    --destructive-foreground: 215 25% 96%;
+    --success: 120 60% 50%;
+    --warning: 45 100% 60%;
+    --destructive: 0 80% 60%;
+    --destructive-foreground: 220 15% 95%;
     
     /* Neutral tones */
-    --muted: 220 23% 11%;
-    --muted-foreground: 215 16% 65%;
-    --border: 220 20% 20%;
-    --input: 220 23% 11%;
-    --ring: 213 94% 68%;
+    --muted: 220 25% 12%;
+    --muted-foreground: 220 15% 65%;
+    --border: 220 30% 18%;
+    --input: 220 25% 12%;
+    --ring: 250 80% 60%;
     
     /* Popover */
-    --popover: 220 23% 7%;
-    --popover-foreground: 215 25% 94%;
+    --popover: 220 25% 8%;
+    --popover-foreground: 220 15% 95%;
     
-    /* Professional gradients */
-    --gradient-primary: linear-gradient(135deg, hsl(213 94% 68%), hsl(189 85% 62%));
-    --gradient-secondary: linear-gradient(135deg, hsl(45 93% 58%), hsl(213 94% 68%));
-    --gradient-glow: linear-gradient(135deg, hsl(213 100% 75%), hsl(189 95% 75%));
-    --gradient-mesh: radial-gradient(ellipse at top left, hsl(213 94% 68% / 0.08), transparent 50%),
-                     radial-gradient(ellipse at bottom right, hsl(189 85% 62% / 0.06), transparent 50%),
-                     radial-gradient(ellipse at center, hsl(45 93% 58% / 0.04), transparent 70%);
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--secondary)));
+    --gradient-glow: linear-gradient(135deg, hsl(var(--primary-glow)), hsl(var(--secondary-glow)));
+    --gradient-mesh: radial-gradient(ellipse at top, hsl(var(--primary) / 0.1), transparent 50%),
+                     radial-gradient(ellipse at bottom right, hsl(var(--secondary) / 0.1), transparent 50%);
     
-    /* Enhanced shadows & effects */
-    --shadow-glow: 0 0 60px hsl(213 94% 68% / 0.25);
-    --shadow-glass: 0 12px 40px hsl(220 27% 4% / 0.5);
-    --shadow-card: 0 8px 32px hsl(220 27% 4% / 0.4);
-    --shadow-elegant: 0 20px 60px hsl(220 27% 4% / 0.3);
+    /* Shadows & Effects */
+    --shadow-glow: 0 0 50px hsl(var(--primary) / 0.3);
+    --shadow-glass: 0 8px 32px hsl(220 25% 6% / 0.4);
+    --shadow-card: 0 4px 20px hsl(220 25% 6% / 0.6);
     
     /* Animations */
     --transition-smooth: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
